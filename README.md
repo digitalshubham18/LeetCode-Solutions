@@ -137,6 +137,7 @@ To consistently improve my problem-solving skills and build a strong foundation 
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3483-unique-3-digit-even-numbers](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/3483-unique-3-digit-even-numbers) |
+| [3493-properties-graph](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/3493-properties-graph) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 ## Math
@@ -278,6 +279,7 @@ To consistently improve my problem-solving skills and build a strong foundation 
 | [0783-minimum-distance-between-bst-nodes](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0785-is-graph-bipartite](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/0785-is-graph-bipartite) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
+| [3493-properties-graph](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/3493-properties-graph) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -297,6 +299,7 @@ To consistently improve my problem-solving skills and build a strong foundation 
 | [0783-minimum-distance-between-bst-nodes](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0785-is-graph-bipartite](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/0785-is-graph-bipartite) |
 | [1096-brace-expansion-ii](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/1096-brace-expansion-ii) |
+| [3493-properties-graph](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/3493-properties-graph) |
 ## Binary Tree
 |  |
 | ------- |
@@ -390,6 +393,7 @@ To consistently improve my problem-solving skills and build a strong foundation 
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3483-unique-3-digit-even-numbers](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/3483-unique-3-digit-even-numbers) |
+| [3493-properties-graph](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/3493-properties-graph) |
 | [3524-find-x-value-of-array-i](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/3524-find-x-value-of-array-i) |
 | [3525-find-x-value-of-array-ii](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/3525-find-x-value-of-array-ii) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -576,6 +580,7 @@ To consistently improve my problem-solving skills and build a strong foundation 
 | ------- |
 | [0200-number-of-islands](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/0200-number-of-islands) |
 | [0785-is-graph-bipartite](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/0785-is-graph-bipartite) |
+| [3493-properties-graph](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/3493-properties-graph) |
 ## Graph Theory
 |  |
 | ------- |
@@ -584,6 +589,7 @@ To consistently improve my problem-solving skills and build a strong foundation 
 | [0210-course-schedule-ii](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/0210-course-schedule-ii) |
 | [0785-is-graph-bipartite](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/0785-is-graph-bipartite) |
 | [1791-find-center-of-star-graph](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/1791-find-center-of-star-graph) |
+| [3493-properties-graph](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/3493-properties-graph) |
 ## Topological Sort
 |  |
 | ------- |
