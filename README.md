@@ -94,6 +94,7 @@ To consistently improve my problem-solving skills and build a strong foundation 
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3884-first-matching-character-from-both-ends](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Stack
 |  |
 | ------- |
@@ -218,6 +219,7 @@ To consistently improve my problem-solving skills and build a strong foundation 
 | [3813-vowel-consonant-score](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/3813-vowel-consonant-score) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Greedy
 |  |
 | ------- |
