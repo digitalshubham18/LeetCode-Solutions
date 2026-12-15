@@ -296,6 +296,7 @@ To consistently improve my problem-solving skills and build a strong foundation 
 | [0783-minimum-distance-between-bst-nodes](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0785-is-graph-bipartite](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/0785-is-graph-bipartite) |
 | [1971-find-if-path-exists-in-graph](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/1971-find-if-path-exists-in-graph) |
+| [1992-find-all-groups-of-farmland](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [3493-properties-graph](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/3493-properties-graph) |
 ## Breadth-First Search
@@ -318,6 +319,7 @@ To consistently improve my problem-solving skills and build a strong foundation 
 | [0785-is-graph-bipartite](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/0785-is-graph-bipartite) |
 | [1096-brace-expansion-ii](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/1096-brace-expansion-ii) |
 | [1971-find-if-path-exists-in-graph](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/1971-find-if-path-exists-in-graph) |
+| [1992-find-all-groups-of-farmland](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [3493-properties-graph](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/3493-properties-graph) |
 ## Binary Tree
 |  |
@@ -401,6 +403,7 @@ To consistently improve my problem-solving skills and build a strong foundation 
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1817-finding-the-users-active-minutes](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/1817-finding-the-users-active-minutes) |
+| [1992-find-all-groups-of-farmland](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2256-minimum-average-difference](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/2256-minimum-average-difference) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
@@ -558,6 +561,7 @@ To consistently improve my problem-solving skills and build a strong foundation 
 | [0835-image-overlap](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/0835-image-overlap) |
 | [0867-transpose-matrix](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/0867-transpose-matrix) |
 | [1572-matrix-diagonal-sum](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/1572-matrix-diagonal-sum) |
+| [1992-find-all-groups-of-farmland](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 ## Quickselect
 |  |
