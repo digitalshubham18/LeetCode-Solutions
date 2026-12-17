@@ -149,6 +149,7 @@ To consistently improve my problem-solving skills and build a strong foundation 
 ## Math
 |  |
 | ------- |
+| [0029-divide-two-integers](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/0029-divide-two-integers) |
 | [0050-powx-n](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/0050-powx-n) |
 | [0067-add-binary](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/0067-add-binary) |
 | [0070-climbing-stairs](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/0070-climbing-stairs) |
@@ -348,6 +349,7 @@ To consistently improve my problem-solving skills and build a strong foundation 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0029-divide-two-integers](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/0029-divide-two-integers) |
 | [0067-add-binary](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/0067-add-binary) |
 | [0287-find-the-duplicate-number](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/0287-find-the-duplicate-number) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/3644-maximum-k-to-sort-a-permutation) |
