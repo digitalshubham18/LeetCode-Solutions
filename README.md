@@ -162,6 +162,7 @@ To consistently improve my problem-solving skills and build a strong foundation 
 | [0204-count-primes](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/0204-count-primes) |
 | [0319-bulb-switcher](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
+| [0672-bulb-switcher-ii](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/0836-rectangle-overlap) |
 | [1201-ugly-number-iii](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/1352-product-of-the-last-k-numbers) |
@@ -302,6 +303,7 @@ To consistently improve my problem-solving skills and build a strong foundation 
 | [0543-diameter-of-binary-tree](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/0572-subtree-of-another-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/0662-maximum-width-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/0733-flood-fill) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0785-is-graph-bipartite](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/0785-is-graph-bipartite) |
@@ -324,6 +326,7 @@ To consistently improve my problem-solving skills and build a strong foundation 
 | [0301-remove-invalid-parentheses](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/0301-remove-invalid-parentheses) |
 | [0404-sum-of-left-leaves](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/0404-sum-of-left-leaves) |
 | [0662-maximum-width-of-binary-tree](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/0662-maximum-width-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/0733-flood-fill) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0785-is-graph-bipartite](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/0785-is-graph-bipartite) |
@@ -361,6 +364,7 @@ To consistently improve my problem-solving skills and build a strong foundation 
 | [0029-divide-two-integers](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/0029-divide-two-integers) |
 | [0067-add-binary](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/0067-add-binary) |
 | [0287-find-the-duplicate-number](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/0287-find-the-duplicate-number) |
+| [0672-bulb-switcher-ii](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/digitalshubham18/LeetCode-Solutions/tree/master/3644-maximum-k-to-sort-a-permutation) |
 ## Simulation
 |  |
